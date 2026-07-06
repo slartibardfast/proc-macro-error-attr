@@ -1,0 +1,15 @@
+[package]
+name = "proc-macro-error-attr"
+version = "1.0.4"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "Attribute macro for proc-macro-error (maintained fork: proc-macro-error-attr2 renamed, retires RUSTSEC-2024-0370)."
+repository = "https://github.com/slartibardfast/proc-macro-error-attr"
+
+[lib]
+name = "proc_macro_error_attr"
+proc-macro = true
+
+[dependencies]
+proc-macro2 = "1"
+quote = "1"
